@@ -1,0 +1,10 @@
+{
+  "id": "better-mindmap-step",
+  "name": "Better Mind Map Step",
+  "version": "1.0.20",
+  "minAppVersion": "1.5.0",
+  "author": "let-mi-think",
+  "authorUrl": "https://github.com/let-mi-think",
+  "description": "Visualize notes as interactive mind maps with clean right-angle bracket lines, collapsible nodes and drag-to-reparent.",
+  "isDesktopOnly": true
+}

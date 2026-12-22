@@ -32,3 +32,12 @@
 .mindmap-container .mm-confirm-btns{display:flex;gap:8px;justify-content:flex-end}
 .mindmap-container .mm-confirm-btns button{padding:6px 14px;border-radius:8px;border:1px solid var(--background-modifier-border);background:var(--interactive-normal);color:var(--text-normal);cursor:pointer;font-size:13px}
 .mindmap-container .mm-confirm-ok{background:#00b96b !important;border-color:#00b96b !important;color:#fff !important;font-weight:600}
+
+/* local fork 1.0.42: empty node min-height + zoom panel */
+.mindmap-container{position:relative}
+.mindmap-container .react-flow__node .mm-label{min-height:1.4em}
+.mm-zoom-panel{position:absolute;right:12px;bottom:12px;z-index:10;display:flex;gap:6px;align-items:center}
+.mm-zoom-panel button{background:var(--background-secondary-alt);color:var(--text-muted);border:1px solid var(--background-modifier-border);border-radius:var(--radius-s,4px);padding:2px 8px;font-size:var(--font-ui-small,.85em);cursor:pointer;box-shadow:var(--shadow-s)}
+.mm-zoom-panel button:hover{color:var(--text-normal);background:var(--interactive-hover)}
+.mindmap-container .mm-edit{display:block}
+.mindmap-container .react-flow{overflow:clip !important}

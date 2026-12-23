@@ -1,7 +1,7 @@
 {
   "id": "better-mindmap-step",
   "name": "Better Mind Map Step",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "minAppVersion": "1.5.0",
   "author": "Utkarsh Raj",
   "description": "Visualize notes as interactive mind maps (local fork, orthogonal step edges)",

@@ -47,3 +47,7 @@
 .mindmap-container .react-flow__node.mm-leaf.mm-empty .mm-label{min-height:2em}
 .mindmap-container .react-flow__node.mm-leaf.mm-empty:hover{border-color:var(--interactive-accent)}
 .mindmap-container .react-flow__node.mm-leaf.mm-empty.selected-node{background:var(--interactive-normal);border:3px solid var(--interactive-accent);box-shadow:0 0 1px var(--interactive-accent)}
+
+/* local fork 1.0.47: leaf nodes get a light card border even when not selected */
+.mindmap-container .react-flow__node.mm-leaf{background:var(--background-primary);border:1px solid var(--background-modifier-border);border-radius:10px;padding:8px 12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.mindmap-container .react-flow__node.mm-leaf:hover{border:1px solid var(--interactive-accent);box-shadow:0 1px 4px rgba(0,0,0,.06),0 0 0 1px var(--interactive-accent)}

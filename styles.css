@@ -41,3 +41,9 @@
 .mm-zoom-panel button:hover{color:var(--text-normal);background:var(--interactive-hover)}
 .mindmap-container .mm-edit{display:block}
 .mindmap-container .react-flow{overflow:clip !important}
+
+/* local fork 1.0.44: empty leaf node visible as dashed box */
+.mindmap-container .react-flow__node.mm-leaf.mm-empty{background:var(--background-primary);border:1px dashed var(--background-modifier-border);border-radius:10px;box-shadow:none;min-width:72px}
+.mindmap-container .react-flow__node.mm-leaf.mm-empty .mm-label{min-height:2em}
+.mindmap-container .react-flow__node.mm-leaf.mm-empty:hover{border-color:var(--interactive-accent)}
+.mindmap-container .react-flow__node.mm-leaf.mm-empty.selected-node{background:var(--interactive-normal);border:3px solid var(--interactive-accent);box-shadow:0 0 1px var(--interactive-accent)}

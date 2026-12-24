@@ -7,6 +7,7 @@ Local fork of [Better Mind Map](https://github.com/linem-davton) (by Utkarsh Raj
 ## Features
 
 - Right-angle bracket layout (left-to-right or top-to-bottom), no lines crossing over nodes
+- Each sibling subtree keeps its own vertical band, so a node's children never rise up beside the previous sibling and levels stay visually distinct
 - Node styles: green capsule root, white card branches, plain-text leaves
 - Double-click a node to edit it in place; Enter commits and creates a sibling, Tab commits and creates a child, Shift+Enter inserts a space, Esc cancels
 - Click a node, then: Enter adds a sibling, Tab adds a child, Shift+Enter adds a note node, Space toggles collapse, Backspace / Delete removes it, Ctrl+Z / Ctrl+Shift+Z undo / redo

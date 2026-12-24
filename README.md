@@ -14,8 +14,8 @@ Local fork of [Better Mind Map](https://github.com/linem-davton) (by Utkarsh Raj
 - Drag a node onto another node to change its parent in the Markdown note; a live hint shows the target and the move is confirmed before applying
 - Edge style button cycles rounded / step / curve / straight lines
 - Buttons and spacing sliders in Chinese (纵向布局 / 全部展开 / 全部折叠 / 连线 / 切到文档, 层级间距, 节点间距)
-- Zoom panel (bottom-right): current zoom percentage (click to reset to 100%) and jump back to the root node
-- Collapse / expand / layout switches re-center on the affected node, and collapsing keeps the expanded view readable (never zooms out below 80% to fit everything)
+- Zoom panel (bottom-right): current zoom percentage (click to reset to 100%), alignment toggle (居中: children spread above and below the parent / 首节点: parent aligns with its first child and siblings stack downward) and jump back to the root node
+- Collapse / expand / layout switches re-center the canvas, and expanding focuses the first child node; collapsing keeps the expanded view readable (never zooms out below 80% to fit everything)
 - Remembers the canvas viewport per note, restored when you reopen the mind map
 - Zoom out without a practical lower limit
 

@@ -12,6 +12,7 @@ Local fork of [Better Mind Map](https://github.com/linem-davton) (by Utkarsh Raj
 - Double-click a node to edit it in place; Enter commits and creates a sibling, Tab commits and creates a child, Shift+Enter inserts a space, Esc cancels
 - Click a node, then: Enter adds a sibling, Tab adds a child, Shift+Enter adds a note node, Space toggles collapse, Backspace / Delete removes it, Ctrl+Z / Ctrl+Shift+Z undo / redo
 - Right-click a node for a menu: edit, add sibling / child / note, jump to the line in the note, delete
+- Drag a sibling node above or below another sibling to reorder it in the note (its subtree moves with it); while dragging the node detaches from its line, and the line re-attaches with a drop indicator only over a valid slot — dropping elsewhere puts it back where it was
 - Drag a node onto another node to change its parent in the Markdown note; a live hint shows the target and the move is confirmed before applying
 - Edge style button cycles rounded / step / curve / straight lines
 - Buttons and spacing sliders in Chinese (纵向布局 / 全部展开 / 全部折叠 / 连线 / 切到文档, 层级间距, 节点间距)

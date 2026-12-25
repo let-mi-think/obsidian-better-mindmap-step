@@ -51,3 +51,8 @@
 /* local fork 1.0.47: leaf nodes get a light card border even when not selected */
 .mindmap-container .react-flow__node.mm-leaf{background:var(--background-primary);border:1px solid var(--background-modifier-border);border-radius:10px;padding:8px 12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
 .mindmap-container .react-flow__node.mm-leaf:hover{border:1px solid var(--interactive-accent);box-shadow:0 1px 4px rgba(0,0,0,.06),0 0 0 1px var(--interactive-accent)}
+
+/* local fork 1.0.50: sibling reorder drop indicator */
+.mindmap-container .react-flow__node.drop-before::before,.mindmap-container .react-flow__node.drop-after::after{content:"";position:absolute;left:0;right:0;height:3px;border-radius:2px;background:var(--interactive-accent);box-shadow:0 0 0 2px color-mix(in srgb, var(--interactive-accent) 25%, transparent);pointer-events:none}
+.mindmap-container .react-flow__node.drop-before::before{top:-17px}
+.mindmap-container .react-flow__node.drop-after::after{bottom:-17px}
